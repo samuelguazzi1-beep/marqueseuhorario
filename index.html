@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Ana Gomes Design</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Ana Gomes Design</h1>
+<p>Agende seu horário</p>
+</header>
+
+<div class="container">
+
+<h2>Escolha o serviço</h2>
+
+<div class="servicos">
+
+<button onclick="selecionarServico('Mão',20)">
+Mão<br>
+<span>R$20</span>
+</button>
+
+<button onclick="selecionarServico('Pé',30)">
+Pé<br>
+<span>R$30</span>
+</button>
+
+<button onclick="selecionarServico('Pé e Mão',40)">
+Pé e Mão<br>
+<span>R$40</span>
+</button>
+
+</div>
+
+<h3 id="valor">Valor selecionado: R$ 0</h3>
+
+<h2>Escolha o horário</h2>
+
+<select id="horario">
+<option>08:00</option>
+<option>09:00</option>
+<option>10:00</option>
+<option>11:00</option>
+<option>12:00</option>
+<option>13:00</option>
+<option>14:00</option>
+<option>15:00</option>
+<option>16:00</option>
+<option>17:00</option>
+<option>18:00</option>
+<option>19:00</option>
+</select>
+
+<h2>Forma de pagamento</h2>
+
+<select id="pagamento">
+<option>Pix</option>
+<option>Dinheiro</option>
+</select>
+
+<button class="agendar" onclick="agendar()">Agendar</button>
+
+</div>
+
+<section class="galeria">
+
+<h2>Galeria de Trabalhos</h2>
+
+<div class="fotos">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+</div>
+
+</section>
+
+<footer>
+
+<p>Contato:</p>
+
+<a href="https://wa.me/5532998540653" target="_blank">
+WhatsApp
+</a>
+
+<br><br>
+
+<a href="https://www.instagram.com/studio_anagomes_nail_designer" target="_blank">
+Instagram
+</a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
